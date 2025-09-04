@@ -1,0 +1,11 @@
+*.log
+logs
+npm-debug.log*
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.env
+.env.*.local
+.vscode/*
+!.vscode/extensions.json
